@@ -65,8 +65,6 @@ void function initFrontierDefenseData()
 	aggressiveReaperSpawns.append(< -3735, 1500, 320 > )
 	aggressiveReaperSpawns.append(< -2202, 1479, 286 > )
 
-	
-
 	array<vector> specialTitanSpawns = []
 	specialTitanSpawns.append( < 1972, 993, 17 > )
 	specialTitanSpawns.append( < 3573, 184, 144 > )
@@ -249,7 +247,7 @@ void function initFrontierDefenseData()
 	WaveSpawn_InfantrySpawn( wave1, "PodGrunt", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.2, 0.8 ) )
 	WaveSpawn_InfantrySpawn( wave1, "Spectre", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.2, 0.8 ) )
 	WaveSpawn_InfantrySpawn( wave1, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
-	WaveSpawn_WaitEnemyAliveAmount( wave1, 14 )
+	WaveSpawn_WaitEnemyAliveAmount( wave1, 10 )
 	
 	WaveSpawn_InfantrySpawn( wave1, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
 	WaveSpawn_InfantrySpawn( wave1, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
@@ -302,12 +300,13 @@ void function initFrontierDefenseData()
 	*/
 
 	//Instead of raffling each titan individually, we raffle titanType to spawn groups of same titan type
-	local titanType = IrisTitanRoulette.getrandom()
+	string titanType = IrisTitanRoulette.getrandom()
 
 	/*	
 		Stage 1 
 		Mixture of Titans and Infantry and few TickReapers
 	*/
+
 	array<WaveSpawnEvent> wave2
 	WaveSpawn_TitanSpawn( wave2, titanType, titanSpawns.getrandom(), 180, "", RandomFloatRange( 0.3, 2.5 ) )
 	WaveSpawn_TitanSpawn( wave2, titanType, titanSpawns.getrandom(), 180, "", RandomFloatRange( 0.3, 2.5 ) )
@@ -533,7 +532,7 @@ void function initFrontierDefenseData()
 	*/ 
 
 	//Same trick as before, we raffle eliteTitanType to spawn groups of same titan type
-	local eliteTitanType = IrisEliteTitanRoulette.getrandom()
+	string eliteTitanType = IrisEliteTitanRoulette.getrandom()
 
 	array<WaveSpawnEvent> wave3
 	WaveSpawn_Announce( wave3, "Everything", 0.0 )
@@ -839,7 +838,7 @@ void function initFrontierDefenseData()
 	WaveSpawn_InfantrySpawn( wave3, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
 	WaveSpawn_InfantrySpawn( wave3, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
 	WaveSpawn_InfantrySpawn( wave3, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
-	WaveSpawn_InfantrySpawn( wave3, "Stalker", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
+	WaveSpawn_InfantrySpawn( wave3, "Spectre", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
 	WaveSpawn_InfantrySpawn( wave3, "Spectre", infantrySpawns.getrandom(), 0.0, "", RandomFloatRange( 0.3, 0.9 ) )
 	WaveSpawn_TitanSpawn( wave3, eliteTitanType, titanSpawns.getrandom(), 180, "", RandomFloatRange( 0.3, 2.5 ), "", 0.0, eFDSD.ALL, eFDTT.TITAN_ELITE )
 	WaveSpawn_TitanSpawn( wave3, eliteTitanType, titanSpawns.getrandom(), 180, "", RandomFloatRange( 0.3, 2.5 ), "", 0.0, eFDSD.ALL, eFDTT.TITAN_ELITE )
