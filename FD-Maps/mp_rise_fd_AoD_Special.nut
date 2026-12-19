@@ -42,12 +42,12 @@ void function initFrontierDefenseData()
 	reaperSpawns.append( < 2486, -126, 244 > )
 
 	array<vector> droneSpawns = []
-	droneSpawns.append( < -2984, -950, 384 > )
-	droneSpawns.append( < -2153, -430, 328 > )
-	droneSpawns.append( < -2954, -957, 384 > )
-	droneSpawns.append( < -1606, -1694, 282 > )
-	droneSpawns.append( < -996, 419, 247 > )
-	droneSpawns.append( < -1291, 1519, 265 > )
+	droneSpawns.append( < -2984, -950, 1000 > )
+	droneSpawns.append( < -2153, -430, 1000 > )
+	droneSpawns.append( < -2954, -957, 1000 > )
+	droneSpawns.append( < -1606, -1694, 1000 > )
+	droneSpawns.append( < -996, 419, 1000 > )
+	droneSpawns.append( < -1291, 1519, 1000 > )
 
 	/*
 		Aggressive Reaper spawn locations for lucky wrapfall kills
@@ -164,7 +164,7 @@ void function initFrontierDefenseData()
 	AddStationaryAIPosition( < 2373, 2591, 276 >, eStationaryAIPositionTypes.LAUNCHER_REAPER )
 	AddStationaryAIPosition( < 1051, 1893, 512 >, eStationaryAIPositionTypes.LAUNCHER_REAPER )
 
-	AddStationaryAIPosition( < 1947, 3116, 8 >, eStationaryAIPositionTypes.MORTAR_TITAN )
+	AddStationaryAIPosition( < 1647, 3116, 8 >, eStationaryAIPositionTypes.MORTAR_TITAN )
 	AddStationaryAIPosition( < 3014, 3549, 90 >, eStationaryAIPositionTypes.MORTAR_TITAN )
 	AddStationaryAIPosition( < 3120, 2990, 14 >, eStationaryAIPositionTypes.MORTAR_TITAN )
 	AddStationaryAIPosition( < 3154, 2566, 42 >, eStationaryAIPositionTypes.MORTAR_TITAN )
