@@ -166,11 +166,7 @@ void function initFrontierDefenseData()
 	AddStationaryAIPosition( < 3014, 3549, 90 >, eStationaryAIPositionTypes.MORTAR_TITAN )
 	AddStationaryAIPosition( < 3120, 2990, 14 >, eStationaryAIPositionTypes.MORTAR_TITAN )
 	AddStationaryAIPosition( < 3154, 2566, 42 >, eStationaryAIPositionTypes.MORTAR_TITAN )
-	AddStationaryAIPosition( < 2479, 3200, 8 >, eStationaryAIPositionTypes.MORTAR_TITAN )
-	AddStationaryAIPosition( < 2043, 2252, 8 >, eStationaryAIPositionTypes.MORTAR_TITAN )
-	AddStationaryAIPosition( < 2077, 1370, 34 >, eStationaryAIPositionTypes.MORTAR_TITAN )
-	AddStationaryAIPosition( < 2501, 1369, 70 >, eStationaryAIPositionTypes.MORTAR_TITAN )
-
+	
 
 	AddStationaryAIPosition( < -3129, 1339, 320 >, eStationaryAIPositionTypes.SNIPER_TITAN )
 	AddStationaryAIPosition( < -2559, -510, 384 >, eStationaryAIPositionTypes.SNIPER_TITAN )
